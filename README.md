@@ -1,6 +1,6 @@
 <h1 align="center">Hey, Olá, Ciao, こんにちは</h1>
 
-<h3>📛 Full name: Gabriel Amara <br><br> 🧙‍♂️ Age: 27 years old <br><br> 🗺️ Location: São Paulo - Brazil <br><br> 👅 Languages: Portuguese, English and Italian<br><br> 💼 Working: None </h3>
+<h3>📛 Full name: Gabriel Amara <br><br> 🧙‍♂️ Age: 28 years old <br><br> 🗺️ Location: São Paulo - Brazil <br><br> 👅 Languages: Portuguese, English and Italian<br><br> 💼 Working: None </h3>
   
 
 <h2>Diplomas</h2>
